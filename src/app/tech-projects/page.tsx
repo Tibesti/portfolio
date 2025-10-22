@@ -180,8 +180,8 @@ const TechProjects = () => {
               Interested in Collaborating?
             </h2>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-              I'm always excited to work on innovative projects that combine technology with sustainability. 
-              Let's discuss how we can create something amazing together.
+              I&apos;m always excited to work on innovative projects that combine technology with sustainability. 
+              Let&apos;s discuss how we can create something amazing together.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button variant="primary" size="lg" href="/contact">

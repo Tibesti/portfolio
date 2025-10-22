@@ -236,9 +236,9 @@ const EnergyProjects = () => {
               Ready to Power the Future?
             </h2>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-              Let's work together to create sustainable energy solutions that make a real difference. 
-              Whether you're looking to optimize existing systems or implement new renewable energy projects, 
-              I'm here to help.
+              Let&apos;s work together to create sustainable energy solutions that make a real difference. 
+              Whether you&apos;re looking to optimize existing systems or implement new renewable energy projects, 
+              I&apos;m here to help.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button variant="primary" size="lg" href="/contact">

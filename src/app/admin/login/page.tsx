@@ -112,9 +112,9 @@ const AdminLogin = () => {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-center"
         >
-          <a href="/" className="text-primary-green hover:text-primary-green-dark font-medium">
+          {/* <a href="/" className="text-primary-green hover:text-primary-green-dark font-medium">
             ← Back to main site
-          </a>
+          </a> */}
         </motion.div>
       </div>
     </div>

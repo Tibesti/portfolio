@@ -40,7 +40,7 @@ const Contact = () => {
           >
             <h1 className="text-5xl lg:text-6xl font-bold mb-6">Get In Touch</h1>
             <p className="text-xl lg:text-2xl mb-8 text-gray-100 max-w-3xl mx-auto">
-              Ready to collaborate on innovative projects? Let's discuss how we can create 
+              Ready to collaborate on innovative projects? Let&apos;s discuss how we can create 
               sustainable solutions together.
             </p>
           </motion.div>
@@ -197,7 +197,7 @@ const Contact = () => {
               </Card>
 
               <Card>
-                <h3 className="text-2xl font-bold text-gray-900 mb-6">Let's Connect</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Let&apos;s Connect</h3>
                 <p className="text-gray-600 mb-6">
                   Follow me on social media for the latest updates on technology and energy innovation.
                 </p>

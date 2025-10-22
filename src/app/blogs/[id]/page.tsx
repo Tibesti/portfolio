@@ -4,8 +4,8 @@ import { motion } from 'framer-motion';
 import Button from '@/components/Button';
 import Footer from '@/components/Footer';
 
-const BlogDetail = async ({ params }: { params: Promise<{ id: string }> }) => {
-  const { id } = await params;
+const BlogDetail = ({ params }: { params: { id: string }}) => {
+  const { id } = params;
   // In a real app, you'd fetch this data based on the ID
   const blog = {
     id: id,

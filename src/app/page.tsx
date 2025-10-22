@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Image from 'next/image';
+// import Image from 'next/image';
 import Button from '@/components/Button';
 import Card from '@/components/Card';
 import Footer from '@/components/Footer';
@@ -19,7 +19,7 @@ const Home = () => {
               transition={{ duration: 0.8 }}
             >
               <h1 className="text-5xl lg:text-6xl font-bold mb-6 font-heading">
-                Hi, I'm <span className="text-gray-300">Tobiloba</span>
+                Hi, I&apos;m <span className="text-gray-300">Tobiloba</span>
               </h1>
               <p className="text-xl lg:text-2xl mb-8 text-gray-100 font-body">
                 A multidimensional professional bridging technology and energy innovation
@@ -397,7 +397,7 @@ const Home = () => {
                         <span key={i} className="text-yellow-400 text-lg">★</span>
                       ))}
                     </div>
-                    <p className="text-gray-600 italic mb-4">"{testimonial.content}"</p>
+                    <p className="text-gray-600 italic mb-4">&quot;{testimonial.content}&quot;</p>
                     <div className="border-t pt-4">
                       <h4 className="font-semibold text-gray-900">{testimonial.name}</h4>
                       <p className="text-primary-green text-sm">{testimonial.role}</p>
